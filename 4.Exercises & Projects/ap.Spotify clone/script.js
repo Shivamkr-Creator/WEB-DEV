@@ -1,12 +1,24 @@
-async function main() {
-    let a = await fetch("D:\\WEB DEV\\4.Exercises & Projects\\ap.Spotify clone\\data.json", {
-        method: "GET",
-        headers: {
-            'Authorization': 'Bearer YOUR_ACCESS_TOKEN'
+async function getSongs() {
+    let a = await fetch("http://127.0.0.1:3000/songs");
+    let response = await a.text();
+    console.log(response);
+    let div = document.createElement("div");
+    div.innerHTML = response;
+    let as = div.getElementsByTagName("a");
+    // console.log(as);
+    let songs = []
+    for (let index = 0; index < as.length; index++) {
+        const element = as[index];
+        if (element.href.endsWith(".mp3")) {
+            songs.push(element.href)
         }
-    });
-    let data = await a.json();
-    console.log(data); 
+    }
+    return songs
+    // console.log(songs);
 }
 
+async function main() {
+    let songs = await getSongs();
+    console.log(songs);
+}
 main();

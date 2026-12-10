@@ -18,7 +18,22 @@ async function getSongs() {
 }
 
 async function main() {
+    //getting songs from the server
     let songs = await getSongs();
     console.log(songs);
+
+    let songsUl = document.querySelector(".songslist").getElementsByTagName("ul")[0];
+    for (const song of songs) {
+        songsUl.innerHTML = songsUl.innerHtml + `<li>${song}</li>`;
+    }
+
+    //playing the songs
+    var audio = new Audio(songs[0]);
+    audio.play();
+
+    audio.addEventListener("ontimeupdate", () => {
+        let duration = audio.duration;
+        // audio.play();
+    });
 }
 main();

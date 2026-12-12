@@ -152,10 +152,48 @@ body {
     gap: 10px;
 }
 
-.songslist{
-    padding: 10px 30px;
+.songslist {
+    margin-top: 10px;
+    padding: 10px;
+    max-height: 60vh;
+    overflow-y: scroll;
 }
 
-.songslist ul li{
-    list-style-type: decimal;
+.songslist ul li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid rgb(78, 76, 76);
+}
+.songslist ul span {
+    font-size: 10px;
+}
+
+.songslist ul li > img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0; /* stops it from growing */
+}
+
+.songslist ul li .songinfo {
+    flex: 1;
+}
+
+.playnow {
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.playnow img {
+    width: 22px !important;
+    height: 22px !important;
 }

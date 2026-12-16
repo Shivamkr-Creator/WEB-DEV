@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ranchi University CampusShelf - PYQ, Notes, Syllabus</title>
+  <link rel="canonical" href="https://campusshelf.in/" />
+  <meta name="description" content="Free Ranchi University PYQ, Notes, Syllabus &amp; Study Material for BCA, B.Com, BA, B.Sc. Download Previous Year Question Papers." />
+  <meta name="keywords" content="Ranchi University PYQ, Ranchi University Notes, CampusShelf, RU Previous Year Question Paper" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col antialiased selection:bg-accent-500 selection:text-white">
+
+  <!-- ==================== TOP NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Logo -->
+        <a href="#home" data-nav="home" class="flex items-center gap-2.5 group focus:outline-none">
+          <div class="w-9 h-9 rounded-lg bg-navy-900 flex items-center justify-center shadow-sm group-hover:bg-navy-800 transition-colors">
+            <svg class="w-5 h-5 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-lg tracking-tight text-navy-900 leading-none">
+              RU <span class="text-accent-600">PYQ</span>
+            </span>
+            <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 leading-tight mt-0.5">
+              Ranchi University
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-1" aria-label="Primary Navigation">
+          <a href="#home" data-nav="home" class="nav-link px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors">Home</a>
+          <a href="#courses" data-nav="courses" class="nav-link px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors">Courses</a>
+          <a href="#about" data-nav="about" class="nav-link px-3.5 py-2 rounded-lg text-sm font-semibold transition-colors">About</a>
+        </nav>
+
+        <!-- Mobile Hamburger -->
+        <div class="flex items-center gap-3 md:hidden">
+          <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-slate-600 hover:text-navy-900 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-navy-900" aria-label="Toggle Menu" aria-expanded="false">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-3 space-y-1 shadow-lg">
+      <a href="#home" data-nav="home" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold">Home</a>
+      <a href="#courses" data-nav="courses" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold">Courses</a>
+      <a href="#about" data-nav="about" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold">About</a>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="flex-1">
+
+    <!-- ========== VIEW 1: HOME (Hero + Filters + Subject Grid) ========== -->
+    <section id="view-home" class="view-section">
+      <!-- Hero Section -->
+      <div class="hero-pattern text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+          <div class="max-w-3xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-accent-100 mb-5">
+              <span class="w-2 h-2 rounded-full bg-accent-500 animate-pulse"></span>
+              100% Free &amp; Exam-Ready Archive for RU Students
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight text-white leading-[1.15]">
+              Ranchi University <span class="text-accent-500">PYQ</span>
+            </h1>
+
+            <p class="mt-4 text-base sm:text-lg text-slate-200 font-medium max-w-2xl mx-auto leading-relaxed">
+              Ranchi University ke saare Previous Year Papers, ek jagah - Free me
+            </p>
+
+            <!-- Hero Search Bar -->
+            <div class="mt-8 max-w-2xl mx-auto">
+              <div class="relative flex items-center bg-white rounded-2xl shadow-xl shadow-navy-950/30 p-1.5 border border-white/20 focus-within:ring-2 focus-within:ring-accent-500">
+                <div class="pl-3.5 pr-2 text-slate-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+                  </svg>
+                </div>
+                <input
+                  id="search-input"
+                  type="text"
+                  autocomplete="off"
+                  placeholder="Search Subject, Semester, Year..."
+                  class="w-full py-2.5 sm:py-3 px-2 text-slate-800 placeholder-slate-400 text-sm sm:text-base font-medium bg-transparent focus:outline-none"
+                />
+                <button id="clear-search-btn" type="button" class="hidden px-2.5 py-1.5 text-xs font-semibold text-slate-400 hover:text-slate-600" aria-label="Clear search">
+                  Clear
+                </button>
+                <button id="search-btn" type="button" class="px-4 sm:px-6 py-2.5 sm:py-3 rounded-xl bg-accent-500 hover:bg-accent-600 text-white text-sm font-bold transition-colors shrink-0">
+                  Search
+                </button>
+              </div>
+              <p id="quick-searches" class="mt-2.5 text-xs text-slate-300/90"></p>
+            </div>
+
+            <!-- Live Stats Strip -->
+            <div class="mt-9 grid grid-cols-3 gap-3 sm:gap-6 max-w-xl mx-auto pt-6 border-t border-white/10">
+              <div>
+                <div id="stat-total-papers" class="font-display text-xl sm:text-2xl font-extrabold text-white">0</div>
+                <div class="text-xs text-slate-300 font-medium">Verified Papers</div>
+              </div>
+              <div>
+                <div id="stat-total-subjects" class="font-display text-xl sm:text-2xl font-extrabold text-accent-400">0</div>
+                <div class="text-xs text-slate-300 font-medium">Subjects Covered</div>
+              </div>
+              <div>
+                <div class="font-display text-xl sm:text-2xl font-extrabold text-white" id="stat-total-courses"></div>
+                <div class="text-xs text-slate-300 font-medium" id="stat-semester-range"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filters + Subject Grid Container -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <!-- Filter Controls Card -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-6 mb-8">
+          <div class="flex flex-col gap-5">
+            <!-- Course Filter -->
+            <div>
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Select Course</span>
+                <button id="reset-filters-btn" type="button" class="hidden text-xs font-semibold text-accent-600 hover:text-accent-700 underline">
+                  Reset all filters
+                </button>
+              </div>
+              <div id="course-filters" class="flex flex-wrap gap-2">
+                <!-- Populated dynamically by app.js -->
+              </div>
+            </div>
+
+            <!-- Semester Filter -->
+            <div class="pt-4 border-t border-slate-100">
+              <span class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5">Select Semester</span>
+              <div id="semester-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                <!-- Populated dynamically by app.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results Header -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-navy-900">
+              Available Subjects
+            </h2>
+            <p id="results-summary" class="text-sm text-slate-500 mt-0.5">
+              Showing all subjects
+            </p>
+          </div>
+          <div class="text-xs font-medium text-slate-500 bg-white border border-slate-200 rounded-lg px-3 py-1.5 self-start sm:self-auto">
+            Tip: Click any subject card to view year-wise papers
+          </div>
+        </div>
+
+        <!-- Subject Cards Grid -->
+        <div id="subjects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Cards rendered dynamically by app.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="hidden bg-white rounded-2xl border border-dashed border-slate-300 p-10 text-center">
+          <div class="w-14 h-14 mx-auto rounded-full bg-slate-100 flex items-center justify-center text-slate-400 mb-4">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 9.75l4.5 4.5m0-4.5l-4.5 4.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-navy-900">No matching subjects found</h3>
+          <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">
+            Koi paper nahi mila is filter ke liye. Try clearing filters or searching with a different keyword.
+          </p>
+          <div class="mt-5 flex flex-wrap justify-center gap-3">
+            <button id="empty-reset-btn" type="button" class="px-4 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold transition-colors">
+              Show All Subjects
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VIEW 2: PAPER LIST PAGE (Year-wise View + Download) ========== -->
+    <section id="view-papers" class="view-section hidden">
+      <div class="bg-navy-900 text-white py-8 sm:py-10 border-b border-navy-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Breadcrumb / Back -->
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <button id="back-to-subjects-btn" type="button" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-200 hover:text-white bg-white/10 hover:bg-white/15 px-3.5 py-1.5 rounded-lg transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+              </svg>
+              Back to Subjects
+            </button>
+            <span id="paper-course-badge" class="px-3 py-1 rounded-full bg-accent-500/20 border border-accent-500/40 text-accent-300 text-xs font-bold"></span>
+          </div>
+
+          <h1 id="paper-subject-title" class="font-display text-2xl sm:text-4xl font-extrabold tracking-tight"></h1>
+          <p id="paper-subject-subtitle" class="mt-2 text-sm sm:text-base text-slate-300"></p>
+        </div>
+      </div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <!-- Info Strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          <div class="bg-white rounded-xl border border-slate-200 p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-navy-50 text-navy-900 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+              </svg>
+            </div>
+            <div>
+              <div class="text-xs text-slate-500 font-medium">Available Papers</div>
+              <div id="paper-count-stat" class="font-display font-bold text-navy-900"></div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl border border-slate-200 p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-accent-50 text-accent-600 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+              </svg>
+            </div>
+            <div>
+              <div class="text-xs text-slate-500 font-medium">Latest Paper</div>
+              <div id="paper-latest-stat" class="font-display font-bold text-navy-900"></div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl border border-slate-200 p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <div class="text-xs text-slate-500 font-medium">Access Cost</div>
+              <div class="font-display font-bold text-emerald-700">Free Google Drive PDF</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Year-wise Paper Rows -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <div class="px-5 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+            <h2 class="font-display font-bold text-navy-900 text-base sm:text-lg">Year-wise Question Papers</h2>
+            <span class="text-xs font-semibold text-slate-500">Sorted: Newest First</span>
+          </div>
+          <div id="paper-list-rows" class="divide-y divide-slate-100">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VIEW 3: COURSES DIRECTORY ========== -->
+    <section id="view-courses" class="view-section hidden">
+      <div class="bg-navy-900 text-white py-10 sm:py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-accent-400 mb-2">Browse by Stream</span>
+          <h1 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight">Ranchi University Courses</h1>
+          <p class="mt-2 text-slate-300 max-w-2xl text-sm sm:text-base">
+            Apna course aur semester select karein aur direct previous year question papers download karein.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div id="courses-directory-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VIEW 4: ABOUT PAGE ========== -->
+    <section id="view-about" class="view-section hidden">
+      <div class="bg-navy-900 text-white py-10 sm:py-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-accent-400 mb-2">About This Initiative</span>
+          <h1 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight">About Ranchi University PYQ</h1>
+          <p class="mt-2 text-slate-300 max-w-2xl text-sm sm:text-base">
+            Ranchi University ke students ke liye banaya gaya ek clean, fast aur 100% free previous year question paper archive.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-navy-900 text-accent-500 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-navy-900 text-lg">Fast &amp; Distraction-Free</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Koi spam ads ya broken redirect links nahi. Seedha course, semester aur subject choose karo aur Google Drive se PDF download karo.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-navy-900 text-accent-500 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-navy-900 text-lg">Topper Study Approach</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              <span id="about-year-summary"></span> ke papers analyze karne se important questions aur Ranchi University exam pattern clear ho jaata hai.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-navy-900 text-accent-500 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-navy-900 text-lg">Built for Students</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Ranchi University ke students ke liye curated question paper archive, taaki har semester ki exam preparation aasan ho sake.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-display font-bold text-xl text-navy-900">Ready to start preparing?</h2>
+            <p class="text-sm text-slate-600 mt-1">Explore all subjects across <span id="about-course-list"></span>.</p>
+          </div>
+          <a href="#home" data-nav="home" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-bold transition-colors shrink-0">
+            Browse Question Papers
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-navy-950 text-slate-300 border-t border-navy-800 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-display font-extrabold text-xl text-white">RU <span class="text-accent-500">PYQ</span></span>
+            <span class="text-xs px-2 py-0.5 rounded bg-white/10 text-slate-200 font-medium">Free Archive</span>
+          </div>
+          <p class="mt-2 text-sm text-slate-400 max-w-md">
+            Ranchi University ke saare Previous Year Papers, ek jagah - Free me
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
+          <a href="#home" data-nav="home" class="hover:text-accent-400 transition-colors">Home</a>
+          <a href="#courses" data-nav="courses" class="hover:text-accent-400 transition-colors">Courses</a>
+          <a href="#about" data-nav="about" class="hover:text-accent-400 transition-colors">About</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm">
+        <p class="font-semibold text-white">
+          Made for Ranchi University Students
+        </p>
+        <p class="text-slate-400" id="footer-course-list"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Data & Application Logic -->
+  <script src="pyqs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+/* ==========================================================================
+   dark-mode.css - drop-in dark mode for ANY website. No JavaScript needed.
+
+   SETUP (2 steps)
+   1. In <head>:   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+                   <link rel="stylesheet" href="dark-mode.css">
+   2. Right after <body>, paste:
+        <input type="checkbox" id="dm-toggle" class="dm-input" aria-label="Toggle dark mode">
+        <label for="dm-toggle" class="dm-btn"></label>
+
+   The button sits fixed at the bottom of the screen. To move it, change
+   --dm-bottom / --dm-right below (use --dm-left instead of --dm-right for
+   the left side).
+   ========================================================================== */
+
+:root {
+  /* --dm-bottom: 20px; */
+  --dm-right: 275px;
+  --dm-bg: #111827;
+  --dm-safe-bottom: env(safe-area-inset-bottom, 0px);  /* iPhone home bar */
+  --dm-safe-right: env(safe-area-inset-right, 0px);
+  --dm-fg: #ffffff;
+}
+
+/* Checkbox stays focusable for keyboard users but is invisible */
+.dm-input {
+  position: fixed;
+  bottom: calc(var(--dm-bottom) + var(--dm-safe-bottom));
+  right: calc(var(--dm-right) + var(--dm-safe-right));
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  margin: 0;
+  z-index: 2147483647;
+}
+
+/* The toggle button (a label for the checkbox) */
+.dm-btn {
+  position: fixed;
+  bottom: calc(var(--dm-bottom) + var(--dm-safe-bottom));
+  right: calc(var(--dm-right) + var(--dm-safe-right));
+  min-height: 44px;                 /* comfortable thumb target */
+  touch-action: manipulation;       /* no double-tap zoom or tap delay */
+  z-index: 2147483646;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--dm-bg);
+  color: var(--dm-fg);
+  font: 600 14px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.dm-btn::before { content: "\1F319"; font-size: 18px; }
+.dm-btn::after  { content: "Dark mode"; }
+
+/* Phones: compact round icon button so it covers less of the page */
+@media (max-width: 600px) {
+  .dm-btn {
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    justify-content: center;
+  }
+  .dm-btn::before { font-size: 24px; }
+  .dm-btn::after  { display: none; }
+}
+
+.dm-input:focus-visible + .dm-btn {
+  outline: 3px solid #3b82f6;
+  outline-offset: 3px;
+}
+
+/* ---------- Dark mode ON ---------- */
+html { transition: filter 0.25s ease, background-color 0.25s ease; }
+
+html:has(.dm-input:checked) {
+  background-color: #fff;                 /* becomes dark after the invert */
+  filter: invert(1) hue-rotate(180deg);   /* flips light <-> dark, keeps hues */
+}
+
+/* Put photos and media back to their real colours */
+html:has(.dm-input:checked) :is(img, picture, video, canvas, iframe, embed, object, [style*="background-image"]) {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* The button looks light on a dark page, and says what a click will do */
+html:has(.dm-input:checked) .dm-btn::before { content: "\2600\FE0F"; filter: invert(1) hue-rotate(180deg); }  /* keep the sun yellow */
+html:has(.dm-input:checked) .dm-btn::after  { content: "Light mode"; }
+
+/* Respect users who reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  html { transition: none; }
+}
+
+/* Don't affect printing */
+@media print {
+  .dm-input, .dm-btn { display: none; }
+  html:has(.dm-input:checked) { filter: none; background-color: transparent; }
+}

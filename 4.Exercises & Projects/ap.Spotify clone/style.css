@@ -67,13 +67,13 @@ body {
     padding: 16px;
 }
 
-.cardcontainer {
+.cardContainer {
     margin: 30px;
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
    overflow-y: scroll;
-    max-height: 70vh;
+    max-height: 60vh;
 }
 
 .card {
@@ -197,3 +197,9 @@ body {
     width: 22px !important;
     height: 22px !important;
 }
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+}
+
